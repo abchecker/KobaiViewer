@@ -3,15 +3,15 @@
     "Author": "AetherForge",
     "Name": "Kobai Viewer",
     "InternalName": "KobaiViewer",
-    "AssemblyVersion": "1.2.1.0",
-    "Description": "Type /kview in the house. Published 3D props stay visible between shows. Close the panel to keep watching. Lights start automatically when the DJ goes live. Use /kview off to disconnect. Uses a house fingerprint. No audio sent. Contains flashing lights.",
+    "AssemblyVersion": "1.2.2.0",
+    "Description": "Type /kview in the house. Close the panel to keep watching. Published 3D props stay between sets. Lights start automatically. During a show the Viewer reports recent on-screen beams or lasers for anonymous Director totals. Uses a house fingerprint. No audio or character names sent. Use /kview off to leave. Contains flashing lights.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "See the stage before the set, during the show and after the last track.",
+    "Punchline": "Join the house light show with /kview.",
     "AcceptsFeedback": false,
     "Tags": [
       "housing",
@@ -21,9 +21,9 @@
     "RepoUrl": "https://github.com/abchecker/KobaiViewer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798719232,
-    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip"
+    "LastUpdate": 1798721019,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip"
   }
 ]
