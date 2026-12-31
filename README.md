@@ -11,11 +11,12 @@ Join a house light show controlled by its Director. The pilot uses one plugin fo
 https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 ~~~
 
-3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.1.1.0**. This is a third-party repository. Guests need no other lighting plugin.
+3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.0.0**. This is a third-party repository. Guests need no other lighting plugin.
 
 ## During the show
 
 - Inside the venue, type **/kview** once. If the show has not started, **Waiting for DJ** appears. You can close the panel. The lights will start automatically when the Director goes live.
+- Leave **Show 3D props** on to see the Director’s moving heads, laser projectors, fog machines and rotating mirror ball. These meshes are drawn locally. No minions, housing objects, Lightless or emotes are needed. Some models can overlap characters or scenery in this pilot.
 - Listen to the DJ stream in your own browser or use the game audio. Your sound does not control the lights.
 - If the lights arrive before the music, increase **Light delay** (0–12 seconds). A delayed stream or a buffering event can change timing.
 - Use **Brightness** for local dimming. When a set ends the lights stop and the Viewer waits for the next set in the same room. Use **Leave** or **/kview off** to stop waiting. Leaving the house or logging out also disconnects you.
