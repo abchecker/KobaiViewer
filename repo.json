@@ -3,8 +3,8 @@
     "Author": "AetherForge",
     "Name": "Kobai Viewer",
     "InternalName": "KobaiViewer",
-    "AssemblyVersion": "1.2.8.0",
-    "Description": "Use /kview to auto join nearby stages until logout or /kview off. Sends a house or zone fingerprint and anonymous light status. No guest names, guest coordinates or audio are uploaded by Viewer. Shows may flash. White chase and wall strips require opt-in each visit. Includes Target Spot, outdoor floor rigs and improved steam masking.",
+    "AssemblyVersion": "1.2.9.0",
+    "Description": "Use /kview to auto join nearby stages until logout or /kview off. Sends a house or zone fingerprint and anonymous light status. No guest names, guest coordinates or audio are uploaded by Viewer. Shows may flash. White chase and wall strips require opt-in each visit. Includes local furniture occlusion for CO2 outlets, plumes and mist. Scenery without collision may remain visible through the effect.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
@@ -21,9 +21,9 @@
     "RepoUrl": "https://github.com/abchecker/KobaiViewer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798727008,
-    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.8.0/KobaiViewer-1.2.8.0.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.8.0/KobaiViewer-1.2.8.0.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.8.0/KobaiViewer-1.2.8.0.zip"
+    "LastUpdate": 1798729549,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip"
   }
 ]

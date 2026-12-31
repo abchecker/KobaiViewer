@@ -11,7 +11,7 @@ Join a nearby light show controlled by its Director. The pilot uses one plugin f
 https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 ~~~
 
-3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.8.0**. This is a third-party repository. Guests need no other lighting plugin.
+3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.9.0**. This is a third-party repository. Guests need no other lighting plugin.
 
 ## During the show
 
@@ -20,6 +20,7 @@ https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 - **Brightness** dims your view. Set **Light delay** from 0 to 12 seconds if your stream lags. Listen to the DJ separately. This plugin does not play audio.
 - **White chase** is off by default. Enable it for this visit to see alternating white beams and white or RGB wall strips indoors. Other effects can still flash.
 - **Target Spot** follows a location picked by the Director and dims other show lights. The visible light pool can include people standing nearby. Props, beams and fog are drawn locally. Steam and nozzle masking approximates standing characters and may miss poses or costumes.
+- **CO2 jets and mist** use local scenery collision to hide equipment and smoke behind furniture. Smoke above a low barrier stays visible. Thin objects and furniture without collision may still show some overlap. Numbered placement guides are visible only to the Director.
 - Use **/kview off** to stop following venues. Uninstall this pilot and disable its repository to leave the test.
 
 ## Privacy
