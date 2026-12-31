@@ -3,7 +3,7 @@
     "Author": "AetherForge",
     "Name": "Kobai Viewer",
     "InternalName": "KobaiViewer",
-    "AssemblyVersion": "1.2.2.0",
+    "AssemblyVersion": "1.2.3.0",
     "Description": "Type /kview in the house. Close the panel to keep watching. Published 3D props stay between sets. Lights start automatically. During a show the Viewer reports recent on-screen beams or lasers for anonymous Director totals. Uses a house fingerprint. No audio or character names sent. Use /kview off to leave. Contains flashing lights.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -21,9 +21,9 @@
     "RepoUrl": "https://github.com/abchecker/KobaiViewer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798721019,
-    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.2.0/KobaiViewer-1.2.2.0.zip"
+    "LastUpdate": 1798721623,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.3.0/KobaiViewer-1.2.3.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.3.0/KobaiViewer-1.2.3.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.3.0/KobaiViewer-1.2.3.0.zip"
   }
 ]

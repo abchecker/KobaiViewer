@@ -11,7 +11,7 @@ Join a house light show controlled by its Director. The pilot uses one plugin fo
 https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 ~~~
 
-3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.2.0**. This is a third-party repository. Guests need no other lighting plugin.
+3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.3.0**. This is a third-party repository. Guests need no other lighting plugin.
 
 ## During the show
 
@@ -19,7 +19,7 @@ https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 - Leave **Show 3D props** on to see the Director’s moving heads, laser projectors, fog machines and rotating mirror ball. The stage appears as soon as the Director turns on Props. It remains visible before and after live sets, including to new arrivals, until the Director turns Props off. Light delay applies to the show. These meshes are drawn locally. No minions, housing objects, Lightless or emotes are needed. Some models can overlap characters or scenery in this pilot.
 - Listen to the DJ stream in your own browser or use the game audio. Your sound does not control the lights.
 - If the lights arrive before the music, increase **Light delay** (0–12 seconds). A delayed stream or a buffering event can change timing.
-- Use **Brightness** for local dimming. When a set ends the lights stop and the Viewer waits for the next set in the same room. Use **Leave** or **/kview off** to stop waiting. Leaving the house or logging out also disconnects you.
+- Use **Brightness** for local dimming. This version supports the extended beam range (width up to 10 and music, wave, bass, treble and wash gains up to 4). When a set ends the lights stop and the Viewer waits for the next set in the same room. Use **Leave** or **/kview off** to stop waiting. Leaving the house or logging out also disconnects you.
 
 The Director sees how many Viewer sessions are connected in this house. During a live set the Viewer can send a one-byte status indicating recent on-screen beams or lasers. This status contains no names, camera data or audio. Closing the panel keeps the connection active. Use /kview off to leave.
 
