@@ -3,15 +3,15 @@
     "Author": "AetherForge",
     "Name": "Kobai Viewer",
     "InternalName": "KobaiViewer",
-    "AssemblyVersion": "1.2.9.0",
-    "Description": "Use /kview to auto join nearby stages until logout or /kview off. Sends a house or zone fingerprint and anonymous light status. No guest names, guest coordinates or audio are uploaded by Viewer. Shows may flash. White chase and wall strips require opt-in each visit. Includes local furniture occlusion for CO2 outlets, plumes and mist. Scenery without collision may remain visible through the effect.",
+    "AssemblyVersion": "1.2.10.0",
+    "Description": "Flashing lights. Use /kview to join nearby shows until logout, or /kview nochase to disable white chase and wall strips before joining. Other effects can flash. Use /kview off to stop. Display options start at full brightness, zero delay and 3D props on. Sends a venue fingerprint and anonymous lighting status, without names, guest coordinates or audio.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Join nearby indoor and outdoor lighting shows with /kview.",
+    "Punchline": "Join with /kview. Flashing lights and white chase are on by default.",
     "AcceptsFeedback": false,
     "Tags": [
       "housing",
@@ -21,9 +21,9 @@
     "RepoUrl": "https://github.com/abchecker/KobaiViewer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798729549,
-    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.9.0/KobaiViewer-1.2.9.0.zip"
+    "LastUpdate": 1798732101,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.10.0/KobaiViewer-1.2.10.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.10.0/KobaiViewer-1.2.10.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.10.0/KobaiViewer-1.2.10.0.zip"
   }
 ]
