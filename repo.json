@@ -3,15 +3,15 @@
     "Author": "AetherForge",
     "Name": "Kobai Viewer",
     "InternalName": "KobaiViewer",
-    "AssemblyVersion": "1.2.0.0",
-    "Description": "Type /kview inside the house. You can close the panel while waiting for the DJ. Use Show 3D props to hide or show the stage equipment. Use /kview off to leave. Connects using a house fingerprint. No audio sent. Contains flashing lights.",
+    "AssemblyVersion": "1.2.1.0",
+    "Description": "Type /kview in the house. Published 3D props stay visible between shows. Close the panel to keep watching. Lights start automatically when the DJ goes live. Use /kview off to disconnect. Uses a house fingerprint. No audio sent. Contains flashing lights.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "LoadRequiredState": 0,
     "LoadSync": false,
     "CanUnloadAsync": false,
     "LoadPriority": 0,
-    "Punchline": "Join the house show with /kview for lights and 3D stage props.",
+    "Punchline": "See the stage before the set, during the show and after the last track.",
     "AcceptsFeedback": false,
     "Tags": [
       "housing",
@@ -21,9 +21,9 @@
     "RepoUrl": "https://github.com/abchecker/KobaiViewer",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798718728,
-    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.0.0/KobaiViewer-1.2.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.0.0/KobaiViewer-1.2.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.0.0/KobaiViewer-1.2.0.0.zip"
+    "LastUpdate": 1798719232,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.2.1.0/KobaiViewer-1.2.1.0.zip"
   }
 ]
