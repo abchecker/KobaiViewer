@@ -1,6 +1,6 @@
-# Kobai Viewer · House pilot
+# Kobai Viewer · Venue pilot
 
-Join a house light show controlled by its Director. The pilot uses one plugin for Dalamud API 15. **Effects may include flashes.** Running the command starts the show if it is live.
+Join a nearby light show controlled by its Director. The pilot uses one plugin for Dalamud API 15. **Effects may include flashes.** Running the command starts the show if it is live.
 
 ## Install or update
 
@@ -11,18 +11,19 @@ Join a house light show controlled by its Director. The pilot uses one plugin fo
 https://raw.githubusercontent.com/abchecker/KobaiViewer/pilot/repo.json
 ~~~
 
-3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.7.0**. This is a third-party repository. Guests need no other lighting plugin.
+3. Open **/xlplugins** and install or update **Kobai Viewer** to **1.2.8.0**. This is a third-party repository. Guests need no other lighting plugin.
 
 ## During the show
 
-- Inside the venue, type **/kview** once. If the show has not started, **Waiting for DJ** appears. You can close the panel. The lights will start automatically when the Director goes live.
-- Leave **Show 3D props** on to see the Director’s moving heads, laser projectors, fog machines and rotating mirror ball. The stage appears as soon as the Director turns on Props. It remains visible before and after live sets, including to new arrivals, until the Director turns Props off. Light delay applies to the show. These meshes are drawn locally. No minions, housing objects, Lightless or emotes are needed. Some models can overlap characters or scenery in this pilot.
-- Listen to the DJ stream in your own browser or use the game audio. Your sound does not control the lights.
-- If the lights arrive before the music, increase **Light delay** (0–12 seconds). A delayed stream or a buffering event can change timing.
-- Use **Brightness** for local dimming. **White chase** is off by default. Tick it in /kview to allow alternating white flashes and optional white or RGB wall strips on fast drums for this visit. Motion 0.5.19 controls strip length, thickness and height. All together pulses all walls. Random chooses one shared wall for each pulse. Other effects may still flash. Motion 0.5.16 and Viewer 1.2.5 support moving CO2 plumes and synchronized **All together** and **Random** nozzle patterns. The Director controls base beam brightness and music boost separately. This version supports the extended beam range (width up to 10 and music, wave, bass, treble and wash gains up to 4). When a set ends the lights stop and the Viewer waits for the next set in the same room. Use **Leave** or **/kview off** to stop waiting. Leaving the house or logging out also disconnects you.
+- Type **/kview** once, even before you enter. Close the panel if you like. The Viewer follows venue changes until **Leave**, **/kview off** or logout. It waits for a live set when the DJ is offline.
+- **Show 3D props** displays published equipment before and after live sets. Indoors, a rotating mirror ball can hang above the floor. Outdoors, fixtures sit on the ground and the ball stays off. The pilot supports one outdoor stage per world, territory, instance and housing district subdivision. You see it within the floor radius plus 18 m. Walking 4 m farther out hides it. Re-entering brings it back automatically.
+- **Brightness** dims your view. Set **Light delay** from 0 to 12 seconds if your stream lags. Listen to the DJ separately. This plugin does not play audio.
+- **White chase** is off by default. Enable it for this visit to see alternating white beams and white or RGB wall strips indoors. Other effects can still flash.
+- **Target Spot** follows a location picked by the Director and dims other show lights. The visible light pool can include people standing nearby. Props, beams and fog are drawn locally. Steam and nozzle masking approximates standing characters and may miss poses or costumes.
+- Use **/kview off** to stop following venues. Uninstall this pilot and disable its repository to leave the test.
 
-The Director sees how many Viewer sessions are connected in this house. During a live set the Viewer can send a one-byte status indicating recent on-screen beams or lasers. This status contains no names, camera data or audio. Closing the panel keeps the connection active. Use /kview off to leave.
+## Privacy
 
-Joining sends a fingerprint of the indoor house ID to the Kobai service. The service receives network connection information, including the client IP. The Viewer receives stage positions, lighting settings and effect timing. It sends no character name or audio. The room identifier is for routing and is not a private invitation. The service stores published equipment per house until the Director switches Props off. Saved show layouts are separate.
+While enabled, Viewer connects to the Kobai service using a fingerprint of the house or world and zone. The service receives network connection information including your IP address. Your distance from the stage is checked locally. The Director sees connected sessions, which can include people farther away in the same zone, and anonymous recent light visibility counts. A one-byte visibility report contains no name, camera position, player location or audio.
 
-To leave the pilot, uninstall the pilot plugin and disable this repository. Re-enable the previous repository only if you want the older local preview.
+The service stores published equipment until the Director turns Props off. Saved show layouts are separate. The live show sends light positions including the temporary spotlight location, without a target name or ID. Venue identifiers are for routing and do not restrict admission. No additional lighting plugin, minions or housing objects are needed.
