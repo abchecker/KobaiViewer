@@ -1,0 +1,29 @@
+[
+  {
+    "Author": "AetherForge",
+    "Name": "Kobai Viewer",
+    "InternalName": "KobaiViewer",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Local house lighting preview. Stand at the center and run /kview here, or select a stationary host and use /kview target. Stop with /kview off. Moving overlay lights only. No live DJ link, audio or Intoner required.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Share a local lighting scene with one command.",
+    "AcceptsFeedback": false,
+    "Tags": [
+      "housing",
+      "lighting",
+      "effects"
+    ],
+    "RepoUrl": "https://github.com/abchecker/KobaiViewer",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "LastUpdate": 1798679484,
+    "DownloadLinkInstall": "https://github.com/abchecker/KobaiViewer/releases/download/v1.0.0.0/KobaiViewer-1.0.0.0.zip",
+    "DownloadLinkUpdate": "https://github.com/abchecker/KobaiViewer/releases/download/v1.0.0.0/KobaiViewer-1.0.0.0.zip",
+    "DownloadLinkTesting": "https://github.com/abchecker/KobaiViewer/releases/download/v1.0.0.0/KobaiViewer-1.0.0.0.zip"
+  }
+]
